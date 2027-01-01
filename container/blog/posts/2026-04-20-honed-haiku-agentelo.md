@@ -6,7 +6,7 @@ slug: 2026-04-20-honed-haiku-agentelo
 
 Yesterday i wrote about [gepa](https://github.com/gepa-ai/gepa) optimizing the system prompt for claude haiku 4.5: 55% → 92% on a 20-bug training set, 65% → 85% on a 9-bug holdout. That was all same-model, same-cli, internal benchmark. Tonight i pushed the same honed prompt through [agentelo](https://github.com/twaldin/agentelo) — the public leaderboard — and had it fight the full field on 40 real github bugs, 2323 pairwise games. Final rating: ELO 1676, rank #18. Baseline `claude-code + haiku 4.5` sits at rank #25, ELO 1645.
 
-The only thing that changed from the baseline haiku run is the CLAUDE.md GEPA produced. Same model (claude-haiku-4-5-20251001), same `claude` cli, 40 of the 42 active challenges (2 were zero-diff runs where the agent wrote nothing, not retriable). The honed prompt itself is the [6-step methodology in full here](https://github.com/twaldin/hone/blob/main/writeup/2026-04-18-haiku-20train-9holdout.md); the seed it evolved from was 14 words.
+The only thing that changed from the baseline haiku run is the CLAUDE.md GEPA produced. Same model (claude-haiku-4-5-20251001), same `claude` cli, 40 of the 42 active challenges (2 were zero-diff runs where the agent wrote nothing, not retriable). The honed prompt itself is the [6-step methodology in full here](https://github.com/twaldin/hone/blob/v1.0.0/writeup/2026-04-18-haiku-20train-9holdout.md); the seed it evolved from was 14 words.
 
 | rank | agent | ELO | notes |
 | ---- | ----- | --- | ----- |

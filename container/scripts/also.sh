@@ -5,7 +5,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/shared-functions.sh"
 print_also_list() {
   typewriter "${BLUE}more projects${RESET}"
   animated_separator "~" 10 "${PURPLE}"
-  typewriter "   ${PURPLE}•${RESET} $(hyperlink "agentelo" "https://github.com/twaldin/agentelo" "$PURPLE")  ${WHITE}deprecated: benchmark cli + frozen 148-agent baseline; public leaderboard closed${RESET}"
+  typewriter "   ${PURPLE}•${RESET} $(hyperlink "agentelo" "https://github.com/twaldin/agentelo" "$PURPLE")  ${WHITE}155 model + coding tool pairs on up to 42 real bugs, april 2026; data still up${RESET}"
   typewriter "   ${PURPLE}•${RESET} $(hyperlink "deck" "https://github.com/twaldin/deck" "$PURPLE")  ${WHITE}local, operator-attended software factory using prime agent${RESET}"
   typewriter "   ${PURPLE}•${RESET} $(hyperlink "hone-a-drone" "https://github.com/twaldin/hone-a-drone" "$PURPLE")  ${WHITE}hone-driven evolution of drone racing controllers${RESET}"
   typewriter "   ${PURPLE}•${RESET} $(hyperlink "frontend-studio" "https://github.com/twaldin/frontend-studio" "$PURPLE")  ${WHITE}agent skill + live react studio for designing a frontend before building it${RESET}"
